@@ -14,7 +14,7 @@ C# Nesne Yönelimli Programlama dönem ödevi kapsamında geliştirilen konsol u
 ## Klasör Yapısı
 - `Arayuzler/` - `IAranabilir` arayüzü
 - `Hatalar/` - `GecersizIslemException` özel hata sınıfı
-- `Modeller/` - `IsDurumu` enum'u, `Calisan` ve soyut `IsKalemi` sınıfları (alt sınıflar eklenecek)
+- `Modeller/` - `IsDurumu` enum'u, `Calisan`, soyut `IsKalemi` ve alt sınıflar (`Gorev`, `HataKaydi`, `Arastirma`)
 - `Servisler/` - `Proje` yönetici sınıfı (eklenecek)
 - `Program.cs` - Konsol menüsü (tamamlanacak)
 
@@ -26,7 +26,7 @@ dotnet run
 ## Geliştirme Planı
 - [x] Gün 1: Proje iskeleti, `.gitignore`, `IAranabilir`, `GecersizIslemException`, `IsDurumu`, ilk `README.md`
 - [x] Gün 2: `Calisan` ve soyut `IsKalemi` sınıfları
-- [ ] Gün 3: `Gorev`, `HataKaydi` ve `Arastirma` alt sınıfları
+- [x] Gün 3: `Gorev`, `HataKaydi` ve `Arastirma` alt sınıfları
 - [ ] Gün 4: `Proje` yönetici sınıfı ve iş kuralları
 - [ ] Gün 5: Konsol menüsü (`Program.cs`), hata yakalama ve örnek veriler
 - [ ] Gün 6: Son testler ve detaylı `README.md` dokümantasyonu
