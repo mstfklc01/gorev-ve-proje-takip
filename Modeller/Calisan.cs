@@ -55,6 +55,11 @@ public class Calisan : IAranabilir
         }
     }
 
+    internal void IsKaldir(IsKalemi isKalemi)
+    {
+        _atananIsler.Remove(isKalemi);
+    }
+
     public int TamamlanmamisIsSayisi()
     {
         return _atananIsler.Count(isKalemi => isKalemi.Durum != IsDurumu.Tamamlandi);
