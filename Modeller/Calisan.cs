@@ -42,9 +42,9 @@ public class Calisan : IAranabilir
 
     public Calisan(string adSoyad, string unvan)
     {
-        _id = _sayac++;
         AdSoyad = adSoyad;
         Unvan = unvan;
+        _id = _sayac++;
     }
 
     internal void IsEkle(IsKalemi isKalemi)

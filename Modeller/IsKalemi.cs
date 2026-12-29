@@ -52,11 +52,11 @@ public abstract class IsKalemi : IAranabilir
 
     protected IsKalemi(string baslik, string aciklama, DateTime? olusturmaTarihi = null)
     {
-        _id = _sayac++;
         Baslik = baslik;
         Aciklama = aciklama;
         _olusturmaTarihi = (olusturmaTarihi ?? DateTime.Today).Date;
         _durum = IsDurumu.Yapilacak;
+        _id = _sayac++;
     }
 
     public abstract int TeslimSuresiGun();
