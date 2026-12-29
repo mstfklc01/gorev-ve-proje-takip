@@ -9,7 +9,7 @@ Bir yazılım ekibinin tek bir projedeki işlerini takip etmesini sağlar. Çal�
 
 ## Proje Sahibi
 - **GitHub Kullanıcı Adı:** `mstfklc01`
-- **Ad Soyad / Numara:** *(Teslim öncesinde doldurulabilir)*
+- **Ad Soyad / Numara:** *(Mustafa Kılıç 251109009)*
 - **Katkı Dağılımı:** Bireysel geliştirme — tüm sınıflar, iş kuralları, konsol menüsü ve dokümantasyon `mstfklc01` tarafından geliştirilmiştir.
 
 ## Gereksinimler
