@@ -16,7 +16,7 @@ C# Nesne Yönelimli Programlama dönem ödevi kapsamında geliştirilen konsol u
 - `Hatalar/` - `GecersizIslemException` özel hata sınıfı
 - `Modeller/` - `IsDurumu` enum'u, `Calisan`, soyut `IsKalemi` ve alt sınıflar (`Gorev`, `HataKaydi`, `Arastirma`)
 - `Servisler/` - `Proje` yönetici sınıfı ve iş kuralları
-- `Program.cs` - Konsol menüsü (tamamlanacak)
+- `Program.cs` - Konsol menüsü, hata yakalama ve örnek veriler
 
 ## Çalıştırma
 ```bash
@@ -28,5 +28,5 @@ dotnet run
 - [x] Gün 2: `Calisan` ve soyut `IsKalemi` sınıfları
 - [x] Gün 3: `Gorev`, `HataKaydi` ve `Arastirma` alt sınıfları
 - [x] Gün 4: `Proje` yönetici sınıfı ve iş kuralları
-- [ ] Gün 5: Konsol menüsü (`Program.cs`), hata yakalama ve örnek veriler
+- [x] Gün 5: Konsol menüsü (`Program.cs`), hata yakalama ve örnek veriler
 - [ ] Gün 6: Son testler ve detaylı `README.md` dokümantasyonu
